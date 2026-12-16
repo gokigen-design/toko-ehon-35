@@ -128,9 +128,30 @@ for (const fn of ['applyFilters', 'renderItems', 'resetAllFilters']) {
   assert(html.includes(`function ${fn}`), `${fn} がありません`);
 }
 
-// 公開用 dist/ は index.html だけで、手元と同じ中身
-const distFiles = fs.readdirSync(distDir).filter((name) => !name.startsWith('.'));
-assert(distFiles.length === 1 && distFiles[0] === 'index.html', `dist/ に index.html 以外が入っています: ${distFiles.join(', ')}`);
+// 一番上の画像（前回と同じ作り）
+assert(html.includes('src="assets/hero-toko-ehon-35.webp"'), '一番上の画像がありません');
+assert(html.includes('fetchpriority="high"'), '一番上の画像の優先読み込み指定がありません');
+assert(fs.existsSync(path.join(root, 'assets', 'hero-toko-ehon-35.webp')), 'assets/hero-toko-ehon-35.webp がありません');
+
+// 前回（toko-video-22）と同じ文字サイズ・大きさ
+for (const rule of [
+  'h1 { margin-bottom: 20px; font-size: 32px; }',
+  'h2 { margin-bottom: 20px; font-size: 26px; }',
+  'h3 { margin-bottom: 12px; font-size: 18px; }',
+  'h1 { font-size: 40px; }', 'h2 { font-size: 30px; }', 'h3 { font-size: 20px; }',
+  '.book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }',
+  '.book-card__head { padding: 24px 24px 16px; }',
+  'grid-template-columns: 88px 1fr',
+  '.book-card__title { font-size: 16px; line-height: 1.45; }',
+  '.meta-list { padding: 0 12px 8px; font-size: 14px; line-height: 1.65; }',
+  'font-size: 20px; font-weight: 800; text-align: right;'
+]) {
+  assert(html.includes(rule), `前回と同じ指定になっていません: ${rule}`);
+}
+
+// 公開用 dist/ は index.html と画像だけで、手元と同じ中身
+const distFiles = fs.readdirSync(distDir, { recursive: true }).filter((name) => !path.basename(name).startsWith('.')).sort();
+assert(JSON.stringify(distFiles) === JSON.stringify(['assets', 'assets/hero-toko-ehon-35.webp', 'index.html']), `dist/ に余計なものがあります: ${distFiles.join(', ')}`);
 assert(fs.readFileSync(path.join(distDir, 'index.html'), 'utf8') === html, 'dist/index.html が index.html と違います');
 
 console.log('PASS: 35冊（①18・②9・③8）、PDFとの照合、表示ルール、検索機能、公開用フォルダを確認しました');

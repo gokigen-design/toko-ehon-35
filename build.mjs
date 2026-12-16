@@ -31,4 +31,5 @@ const html = fs.readFileSync(src('template.html'), 'utf8')
 fs.writeFileSync(path.join(root, 'index.html'), html);
 fs.mkdirSync(path.join(root, 'dist'), { recursive: true });
 fs.writeFileSync(path.join(root, 'dist', 'index.html'), html);
+fs.cpSync(path.join(root, 'assets'), path.join(root, 'dist', 'assets'), { recursive: true });
 console.log(`BUILD: ${merged.length}冊を index.html と dist/index.html に書き出しました`);

@@ -2,3 +2,6 @@
 .wrangler/
 node_modules/
 preview-*.png
+_src/hero/*.png
+_src/hero/参考/
+_src/hero/codex.log
