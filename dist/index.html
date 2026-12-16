@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="英語絵本3000冊以上を保有しているトコ厳選、至極の35冊。くくりや好きなものから探せる絵本リストです。">
+  <title>トコの絵本棚｜トコ厳選 至極の35冊</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --beige: #F8FCFD;
+      --beige-deep: #D9EDF1;
+      --pink: #EE5960;
+      --pink-pale: #FFE4E5;
+      --pink-soft: #F2FBFD;
+      --turquoise: #23B7C8;
+      --blue: #168FCC;
+      --purple: #8E4AA3;
+      --yellow: #F8C83E;
+      --green: #66B84B;
+      --ink: #46545A;
+      --deep: #176F91;
+      --line: #D5E6EA;
+      --body-mobile: 16px;
+      --body-desktop: 17px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: "Zen Kaku Gothic New", "Yu Gothic", sans-serif;
+      font-size: var(--body-mobile);
+      line-height: 1.9;
+      word-break: auto-phrase;
+      overflow-wrap: break-word;
+    }
+    button, input { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    a { color: inherit; }
+    img, svg { display: block; max-width: 100%; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 {
+      color: var(--deep);
+      font-family: "M PLUS Rounded 1c", "Yu Gothic", sans-serif;
+      font-weight: 800;
+      line-height: 1.45;
+    }
+    h1 { margin-bottom: 16px; font-size: 40px; }
+    h2 { margin-bottom: 20px; font-size: 26px; }
+    h3 { margin-bottom: 12px; font-size: 18px; }
+    .inner { width: min(100%, 960px); margin: 0 auto; padding-inline: 24px; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .section { padding-block: 48px; }
+    .section--white { background: var(--white); }
+    .section--pink { background: var(--pink-soft); }
+    .section--cream { background: #FFFBEE; }
+    .section-title { position: relative; padding-bottom: 16px; }
+    .section-title::after {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 72px;
+      height: 5px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--turquoise) 0 45%, var(--yellow) 45% 68%, var(--pink) 68% 84%, var(--purple) 84%);
+      content: "";
+    }
+    .section-title small { display: block; color: var(--blue); font-size: 16px; font-weight: 700; }
+
+    /* 一番上：画像の代わりに文字で組んだ見出し */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #E5F8FA 0%, var(--white) 100%);
+    }
+    .hero::before {
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 10px;
+      background: linear-gradient(90deg, var(--pink) 0 18%, var(--yellow) 18% 35%, var(--green) 35% 52%, var(--turquoise) 52% 72%, var(--purple) 72% 88%, #F27B35 88%);
+      content: "";
+    }
+    .hero__inner { padding-block: 56px 48px; text-align: center; }
+    .hero__shelf { display: flex; align-items: flex-end; justify-content: center; gap: 6px; height: 96px; margin: 0 auto 28px; padding-bottom: 6px; border-bottom: 6px solid #C99A63; width: 220px; }
+    .hero__shelf span { display: block; width: 22px; border: 2px solid rgba(70, 84, 90, .25); border-radius: 4px 4px 0 0; }
+    .hero__shelf span:nth-child(1) { height: 70px; background: var(--pink); }
+    .hero__shelf span:nth-child(2) { height: 84px; background: var(--yellow); }
+    .hero__shelf span:nth-child(3) { height: 62px; background: var(--turquoise); }
+    .hero__shelf span:nth-child(4) { height: 78px; background: var(--green); }
+    .hero__shelf span:nth-child(5) { height: 88px; background: var(--purple); }
+    .hero__shelf span:nth-child(6) { height: 66px; background: var(--blue); }
+    .hero__shelf span:nth-child(7) { width: 30px; height: 46px; background: #F27B35; transform: rotate(14deg); transform-origin: bottom left; }
+    .hero__lead { margin-bottom: 12px; color: var(--purple); font-family: "M PLUS Rounded 1c", sans-serif; font-size: 18px; font-weight: 800; line-height: 1.7; }
+    .hero h1 {
+      color: var(--blue);
+      background: linear-gradient(90deg, var(--pink), var(--purple) 34%, var(--blue) 66%, var(--green));
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero__count {
+      display: inline-block;
+      padding: 8px 18px;
+      border: 2px solid var(--turquoise);
+      border-radius: 999px;
+      background: var(--white);
+      color: var(--deep);
+      font-family: "M PLUS Rounded 1c", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .hero__jump { margin: 28px 0 0; }
+    .jump-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 12px 52px 12px 28px;
+      border-bottom: 4px solid #117A9D;
+      border-radius: 16px;
+      color: var(--white);
+      background: var(--turquoise);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .jump-btn::after {
+      position: absolute;
+      top: 46%;
+      right: 24px;
+      width: 9px;
+      height: 9px;
+      border-right: 1.5px solid var(--white);
+      border-bottom: 1.5px solid var(--white);
+      content: "";
+      transform: translateY(-50%) rotate(45deg);
+    }
+    #finderTitle { scroll-margin-top: 16px; }
+
+    /* トコの言葉（はじめに・おわりに） */
+    .letter { max-width: 720px; }
+    .letter p { margin-bottom: 20px; }
+    .letter strong { color: var(--deep); background: linear-gradient(transparent 62%, #FFF0A8 62%); }
+    .letter__list { margin: 0 0 20px; padding: 16px 20px; border: 2px solid var(--line); border-radius: 18px; background: var(--white); list-style: none; }
+    .letter__list li { color: var(--deep); font-family: "M PLUS Rounded 1c", sans-serif; font-weight: 700; }
+    .signature { margin: 28px 0 0; color: var(--purple); font-family: "M PLUS Rounded 1c", sans-serif; font-weight: 800; line-height: 1.6; text-align: right; }
+    .signature span { display: block; font-size: 15px; }
+    .signature strong { font-size: 24px; background: none; color: var(--purple); }
+
+    .guide-grid { display: grid; gap: 16px; margin-top: 24px; }
+    .guide-card {
+      position: relative;
+      min-height: 118px;
+      padding: 18px 18px 18px 76px;
+      border: 2px solid var(--line);
+      border-radius: 24px;
+      background: var(--white);
+    }
+    .guide-card:nth-child(1) { border-top: 8px solid var(--turquoise); }
+    .guide-card:nth-child(2) { border-top: 8px solid var(--pink); }
+    .guide-card:nth-child(3) { border-top: 8px solid var(--yellow); }
+    .guide-card__icon { position: absolute; top: 20px; left: 18px; width: 38px; height: 38px; color: var(--turquoise); }
+    .guide-card:nth-child(2) .guide-card__icon { color: var(--pink); }
+    .guide-card:nth-child(3) .guide-card__icon { color: #C99400; }
+    .guide-card h3 { margin-bottom: 4px; }
+    .guide-card p { margin-bottom: 0; }
+
+    .finder {
+      padding: 20px;
+      border: 3px solid var(--turquoise);
+      border-radius: 28px;
+      background: var(--white);
+    }
+    .search-wrap { position: relative; margin-bottom: 16px; }
+    .search-wrap svg {
+      position: absolute;
+      top: 50%;
+      left: 16px;
+      width: 22px;
+      height: 22px;
+      color: var(--turquoise);
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 16px 12px 50px;
+      border: 2px solid var(--line);
+      border-radius: 16px;
+      color: var(--ink);
+      background: #F8FDFE;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--turquoise); }
+    .filter-group + .filter-group { margin-top: 16px; }
+    .filter-label { margin-bottom: 6px; color: var(--deep); font-weight: 700; }
+    .filter-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-btn {
+      min-height: 40px;
+      padding: 5px 12px;
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      background: var(--white);
+      cursor: pointer;
+    }
+    .filter-btn[aria-pressed="true"] {
+      border-color: var(--turquoise);
+      color: var(--white);
+      background: var(--turquoise);
+    }
+    .finder__foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+    .result-count { margin: 0; color: var(--deep); font-weight: 700; }
+    .reset-btn {
+      min-height: 44px;
+      padding: 8px 14px;
+      border: 2px solid var(--turquoise);
+      border-radius: 999px;
+      color: var(--deep);
+      background: #E5F8FA;
+      cursor: pointer;
+    }
+
+    .group-head { margin-bottom: 28px; }
+    .sub-block + .sub-block { margin-top: 40px; }
+    .sub-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      color: var(--purple);
+    }
+    .sub-title::before { flex: none; width: 14px; height: 14px; border-radius: 50%; background: var(--yellow); content: ""; }
+    .book-grid { display: grid; gap: 24px; }
+    .book-card {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      border: 2px solid var(--line);
+      border-radius: 24px;
+      background: var(--white);
+      overflow: hidden;
+    }
+    .book-card__visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      aspect-ratio: 1 / 1;
+      padding: 18px;
+      background: #EAF7F9;
+      color: inherit;
+      text-decoration: none;
+      overflow: hidden;
+    }
+    .book-card[data-group="2"] .book-card__visual { background: #FFF4D6; }
+    .book-card[data-group="3"] .book-card__visual { background: #F0E6F4; }
+    .book-card__visual:focus-visible { outline-offset: -5px; }
+    .book-card__cover { width: 100%; height: 100%; object-fit: contain; }
+    .book-card__icon {
+      display: none;
+      width: 82px;
+      height: 82px;
+      place-items: center;
+      border: 3px solid var(--line);
+      border-radius: 50%;
+      color: var(--deep);
+      background: rgba(255, 255, 255, .8);
+    }
+    .book-card__visual.is-fallback .book-card__icon { display: grid; }
+    .book-card__icon svg { width: 46px; height: 46px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.7; }
+    .book-card__head { padding: 20px 24px 12px; }
+    .book-card__number { margin-bottom: 6px; color: var(--blue); font-size: 14px; font-weight: 800; }
+    .book-card__title { margin-bottom: 0; overflow-wrap: anywhere; }
+    .interest-chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0 24px 16px; list-style: none; }
+    .interest-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      border: 1px solid rgba(111, 70, 82, .16);
+      border-radius: 999px;
+      color: var(--deep);
+      background: #f7e0e6;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .interest-chip:nth-child(2) { background: #dcecf2; }
+    .interest-chip:nth-child(3) { background: #eee2bd; }
+    .meta-list { margin: 0; padding: 0 24px 16px; list-style: none; }
+    .meta-list li { display: grid; grid-template-columns: 76px 1fr; gap: 10px; padding-block: 6px; border-top: 1px solid var(--beige-deep); }
+    .meta-list strong { color: var(--blue); font-family: "M PLUS Rounded 1c", sans-serif; font-size: 14px; font-weight: 800; }
+    .book-card details { margin-top: auto; border-top: 1px solid var(--line); }
+    .book-card summary {
+      position: relative;
+      padding: 16px 48px 16px 24px;
+      color: var(--blue);
+      font-family: "M PLUS Rounded 1c", sans-serif;
+      font-weight: 800;
+      cursor: pointer;
+      list-style: none;
+    }
+    .book-card summary::-webkit-details-marker { display: none; }
+    .book-card summary::before,
+    .book-card summary::after {
+      position: absolute;
+      top: 50%;
+      right: 24px;
+      width: 14px;
+      height: 1px;
+      background: var(--turquoise);
+      content: "";
+    }
+    .book-card summary::after { transform: rotate(90deg); transition: transform .2s ease; }
+    .book-card details[open] summary::after { transform: rotate(0); }
+    .book-card__detail { padding: 0 24px 24px; }
+    .book-card__detail p { margin-bottom: 20px; }
+    .shop-btn {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 60px;
+      padding: 12px 48px 12px 20px;
+      border-bottom: 4px solid #117A9D;
+      border-radius: 16px;
+      color: var(--white);
+      background: var(--turquoise);
+      text-align: center;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 700;
+    }
+    .shop-btn::after {
+      position: absolute;
+      top: 50%;
+      right: 22px;
+      width: 9px;
+      height: 9px;
+      border-top: 1.5px solid var(--white);
+      border-right: 1.5px solid var(--white);
+      content: "";
+      transform: translateY(-50%) rotate(45deg);
+    }
+    .shop-btn--wide { max-width: 520px; margin: 0 auto; }
+    .empty-state {
+      display: none;
+      padding: 32px 24px;
+      border: 1px solid var(--line);
+      background: var(--white);
+      text-align: center;
+    }
+    .empty-state.is-visible { display: block; }
+    .empty-state p { margin-bottom: 20px; }
+
+    .notice-section { background: #FFF6CF; text-align: center; }
+    .notice-section h2 { line-height: 1.55; }
+    .notice-section p { margin-bottom: 24px; }
+    .message__line { width: 84px; height: 6px; margin: 0 0 24px; border-radius: 999px; background: linear-gradient(90deg, var(--pink), var(--yellow), var(--turquoise), var(--purple)); }
+    .footer { padding-block: 40px; color: var(--white); background: var(--turquoise); text-align: center; }
+    .footer p { margin: 0; font-size: 14px; }
+
+    .mobile-break { display: none; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid var(--purple); outline-offset: 3px; }
+
+    @media (min-width: 720px) {
+      body { font-size: var(--body-desktop); }
+      h1 { font-size: 52px; }
+      h2 { font-size: 30px; }
+      h3 { font-size: 20px; }
+      .inner { padding-inline: 40px; }
+      .section { padding-block: 64px; }
+      .hero__inner { padding-block: 80px 64px; }
+      .hero__lead { font-size: 22px; }
+      .guide-grid { grid-template-columns: repeat(3, 1fr); }
+      .finder { padding: 32px; }
+      .book-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 719px) {
+      .section { padding-block: 40px; }
+      .finder { padding: 16px; }
+      .filter-list { gap: 6px; }
+      .filter-btn { font-size: 14px; }
+      .finder__foot { gap: 8px; }
+      .result-count, .reset-btn { font-size: 14px; }
+      .book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .book-card { border-width: 1px; border-radius: 18px; }
+      .book-card__visual { padding: 12px; }
+      .book-card__icon { width: 58px; height: 58px; border-width: 2px; }
+      .book-card__icon svg { width: 34px; height: 34px; }
+      .book-card__head { padding: 12px 12px 8px; }
+      .book-card__number { margin-bottom: 3px; }
+      .book-card__title { font-size: 16px; line-height: 1.45; }
+      .meta-list { padding: 0 12px 8px; font-size: 14px; line-height: 1.65; }
+      .meta-list li { display: block; padding-block: 6px; }
+      .meta-list strong { display: block; margin-bottom: 1px; }
+      .interest-chips { display: none; }
+      .book-card summary { padding: 11px 32px 11px 12px; font-size: 14px; line-height: 1.5; }
+      .book-card summary::before, .book-card summary::after { right: 12px; width: 12px; }
+      .book-card__detail { padding: 0 12px 12px; font-size: 14px; }
+      .book-card .shop-btn { min-height: 52px; padding-inline: 10px 28px; font-size: 14px; }
+      .book-card .shop-btn::after { right: 12px; }
+      .signature { text-align: left; }
+      .mobile-break { display: block; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="inner hero__inner">
+      <div class="hero__shelf" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      <p class="hero__lead">英語絵本3000冊以上を<br>保有しているトコ厳選</p>
+      <h1>トコの絵本棚</h1>
+      <p class="hero__count">至極の35冊</p>
+      <p class="hero__jump"><a class="jump-btn" href="#finderTitle">35冊から絵本を探す</a></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--white" aria-labelledby="introTitle">
+      <div class="inner letter">
+        <h2 class="section-title" id="introTitle">はじめに<small>絵本リストに込めた想い</small></h2>
+        <p>我が家の3000冊以上の蔵書の中から、これはよかった！子どもが英語絵本に興味をもった！ぜひおうち英語を始めた方に読み聞かせてあげてほしい！と思うものを、35冊厳選しました。</p>
+        <p>リスト内の多くは、息子たちのお気に入りの絵本になり、暗唱音読をしたり、読み聞かせから文字読みにつながったものも多くあります。</p>
+        <p>正直、35冊まで厳選するのは至難の業でした…</p>
+        <p>でも、まずはここから英語絵本育児を始められるように、練りに練って選書したので、ぜひ参考にしていただければと思います。</p>
+        <p>わかりやすくするために、絵本リストのくくりとして3つに分けています。</p>
+        <ul class="letter__list">
+          <li>①乳幼児向けのやさしい絵本</li>
+          <li>②おうち英語スタートが遅くても楽しめる絵本</li>
+          <li>③ステップアップ絵本</li>
+        </ul>
+        <p>ただ、例えば①に関して、必ずしも乳幼児でしか使えないというわけではありません。文字に興味を持ち始めた時に、文字読み促進の絵本として、4〜5才以降でも使用できるものも多くあります。</p>
+        <p><strong>大事なのは、お子さんに、大好きな英語絵本を作ること。</strong></p>
+        <p>ママパパに「また読んで〜！」と言ってもらい、<strong>何度も何度も繰り返し触れる絵本</strong>に出会わせてあげること。</p>
+        <p>そうすることで、絵本育児を軌道に乗せて、絵本とともに成長していく。すると、さらにレベルを上げて、英語力も徐々に長期的に力をつけていくことができるんです。</p>
+        <p>絵本育児のきっかけになる、そして今後も長く使ってもらえるような絵本を厳選しました。</p>
+        <p>「どんな英語絵本を買ったらいいのかわからない」というママたちのお役に立てたら嬉しく思います。</p>
+        <p class="signature"><span>Read &amp; Talk 主宰</span><strong>トコ</strong></p>
+      </div>
+    </section>
+
+    <section class="section section--pink" aria-labelledby="guideTitle">
+      <div class="inner">
+        <h2 class="section-title" id="guideTitle">このサイトの使い方</h2>
+        <div class="guide-grid">
+          <article class="guide-card">
+            <svg class="guide-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+            <h3>条件から探す</h3>
+            <p>くくりや好きなものを選ぶと、候補を絞れます。</p>
+          </article>
+          <article class="guide-card">
+            <svg class="guide-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6.5c3-1.5 5.5-1.5 8 0v12c-2.5-1.5-5-1.5-8 0z"/><path d="M20 6.5c-3-1.5-5.5-1.5-8 0v12c2.5-1.5 5-1.5 8 0z"/></svg>
+            <h3>おすすめを読む</h3>
+            <p>カードの下のボタンから、1冊ずつの紹介が開きます。</p>
+          </article>
+          <article class="guide-card">
+            <svg class="guide-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 7h13l-1.5 8H7.5z"/><path d="M6 7 5 4H3"/><circle cx="9" cy="19" r="1.3"/><circle cx="17" cy="19" r="1.3"/></svg>
+            <h3>本の詳細を見る</h3>
+            <p>表紙かボタンから、Amazonの商品ページが開きます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="finderTitle">
+      <div class="inner">
+        <h2 class="section-title" id="finderTitle">わが子に合う絵本を探す</h2>
+        <div class="finder">
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
+            <label class="sr-only" for="searchInput">絵本の名前や作家名で検索</label>
+            <input class="search-input" id="searchInput" type="search" placeholder="絵本の名前や作家名で検索">
+          </div>
+          <div class="filter-group">
+            <p class="filter-label">くくりから探す</p>
+            <div class="filter-list" id="groupFilters">
+              <button class="filter-btn" type="button" data-filter-group="group" data-filter="1" aria-pressed="false">①乳幼児向け</button>
+              <button class="filter-btn" type="button" data-filter-group="group" data-filter="2" aria-pressed="false">②初級の絵本</button>
+              <button class="filter-btn" type="button" data-filter-group="group" data-filter="3" aria-pressed="false">③ステップアップ絵本</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <p class="filter-label">好きなものから探す</p>
+            <div class="filter-list" id="interestFilters">
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="歌" aria-pressed="false">歌</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="仕掛け・参加型" aria-pressed="false">仕掛け・参加型</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="動物" aria-pressed="false">動物</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="乗り物" aria-pressed="false">乗り物</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="笑える" aria-pressed="false">笑える</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="お話" aria-pressed="false">お話</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="親子の愛情" aria-pressed="false">親子の愛情</button>
+              <button class="filter-btn" type="button" data-filter-group="interest" data-filter="日常のことば" aria-pressed="false">日常のことば</button>
+            </div>
+          </div>
+          <div class="finder__foot">
+            <p class="result-count" id="resultCount" aria-live="polite">35冊表示中</p>
+            <button class="reset-btn" id="resetFilters" type="button">すべて表示</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--pink empty-state" id="emptyState" aria-live="polite">
+      <div class="inner">
+        <h2>条件に合う絵本がありませんでした</h2>
+        <p>条件を1つ減らすか、すべて表示を押してください。</p>
+        <button class="reset-btn" type="button" data-reset-all>すべて表示</button>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="group1Section" aria-labelledby="group1Title">
+      <div class="inner">
+        <div class="group-head">
+          <h2 class="section-title" id="group1Title">① 乳幼児向けの<br class="mobile-break">やさしい絵本<small>おうち英語を始めたらまずはここから</small></h2>
+        </div>
+        <div class="sub-block" id="subSong">
+          <h3 class="sub-title">初期におすすめの歌絵本</h3>
+          <div class="book-grid" data-grid="song"></div>
+        </div>
+        <div class="sub-block" id="subClassic">
+          <h3 class="sub-title">ママも読みやすい名作絵本</h3>
+          <div class="book-grid" data-grid="classic"></div>
+        </div>
+        <div class="sub-block" id="subTrick">
+          <h3 class="sub-title">子ども大好き！仕掛け＆参加型絵本</h3>
+          <div class="book-grid" data-grid="trick"></div>
+        </div>
+        <div class="sub-block" id="subRhyme">
+          <h3 class="sub-title">たくさんライミングを含む絵本</h3>
+          <div class="book-grid" data-grid="rhyme"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--pink" id="group2Section" aria-labelledby="group2Title">
+      <div class="inner">
+        <div class="group-head">
+          <h2 class="section-title" id="group2Title">② 英語スタートが<br class="mobile-break">遅くても楽しめる<br class="mobile-break">初級の絵本</h2>
+        </div>
+        <div class="book-grid" data-grid="2"></div>
+      </div>
+    </section>
+
+    <section class="section section--cream" id="group3Section" aria-labelledby="group3Title">
+      <div class="inner">
+        <div class="group-head">
+          <h2 class="section-title" id="group3Title">③ ステップアップ絵本</h2>
+        </div>
+        <div class="book-grid" data-grid="3"></div>
+      </div>
+    </section>
+
+    <section class="section notice-section" aria-labelledby="shopTitle">
+      <div class="inner">
+        <h2 id="shopTitle">購入検討される方</h2>
+        <p>絵本詳細・リンクはこちらも見てね</p>
+        <a class="shop-btn shop-btn--wide" href="https://www.notion.so/124c2b28c247803abd13fe3481a53c07?pvs=4" target="_blank" rel="noopener noreferrer">絵本の詳細ページ（Notion）を開く</a>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="outroTitle">
+      <div class="inner letter">
+        <div class="message__line" aria-hidden="true"></div>
+        <h2 id="outroTitle">おわりに</h2>
+        <p>絵本選びは、難しいけれど、楽しいもの。親子の時間を自然と増やしてくれて、子どもの記憶にずっと刻まれていく一生の宝物。</p>
+        <p>日本語、英語にかかわらず、言葉の大切さを感じさせてくれたり、普段言えない子どもへの愛情も、絵本を通してだと素直に表現できたり。</p>
+        <p>また、絵本を通して、子どもの好奇心を育てたり、その子の興味関心がどこにあるのかを知ることで、知識や興味を深めていくこともできます。</p>
+        <p><strong>絵本育児は親から子への最高のプレゼント。</strong></p>
+        <p>それを日本語でも英語でも多くのママパパに伝えたい。そんな想いで今回の絵本リストを作成しました。</p>
+        <p>一人でも多くの方にその想いが届きますように。</p>
+        <p class="signature"><span>Read &amp; Talk 主宰</span><strong>トコ</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>トコの絵本棚　至極の35冊</p>
+    <p>© Read &amp; Talk 2026　無断転載・複製を禁じます。</p>
+  </footer>
+
+  <script id="book-data" type="application/json">
+[
+  {"id":1,"group":"1","sub":"song","title":"Brown Bear, Brown Bear, What Do You See?","author":"Bill Martin Jr","illustrator":"Eric Carle","pages":26,"tags":["歌","動物"],"description":"歌調の絵本といえばこれ！音源も流しながらママが読み聞かせるとあっという間に子どもが暗唱しちゃう、鉄板の一冊。\n乳幼児だけでなく、小学生低学年でも、初めての英語絵本に絶対おすすめの本です。","url":"https://www.amazon.co.jp/dp/0805047905","cover":"https://m.media-amazon.com/images/I/514rSiCUl3L._SY445_SX342_.jpg"},
+  {"id":2,"group":"1","sub":"song","title":"Polar Bear, Polar Bear, What Do You Hear?","author":"Bill Martin Jr","illustrator":"Eric Carle","pages":32,"tags":["歌","動物"],"description":"Brown Bearが気に入ったらぜひこちらも挑戦してほしい！動物の声を表す動詞が難しいものがあるけれども、同じように歌調になっている音源も豊富に出ているので、子どもはあっという間に覚えて暗唱してきます。\n「難しい〜！」と思うのは意外と親だけ、と感じる一冊。","url":"https://www.amazon.co.jp/dp/0141334819","cover":"https://m.media-amazon.com/images/I/917jAn33TnS._SY342_.jpg"},
+  {"id":3,"group":"1","sub":"song","title":"Twinkle, Twinkle, Little Star","author":"Caroline Jayne Church","illustrator":"","pages":12,"tags":["歌"],"description":"誰もが知ってるキラキラ星を、ただ流すだけでなく、絵本で！子どもは絵と言葉を繋げることで、意味もしっかり理解できます。\nライミングも理解しやすいので、初期にはおすすめ。","url":"https://www.amazon.co.jp/dp/0545518067","cover":"https://m.media-amazon.com/images/I/81vVmEjatHL._SY342_.jpg"},
+  {"id":4,"group":"1","sub":"song","title":"You Are My Sunshine","author":"Caroline Jayne Church","illustrator":"","pages":12,"tags":["歌","親子の愛情"],"description":"Twinkle, Twinkle, Little Starと同じシリーズ。両方、表紙がキラキラで素敵です。「親にとって子どもがどれだけ特別なのか」というシンプルなメッセージが歌詞に込められています。絵本を読み聞かせることで、「あなたの存在がママパパを幸せにしてくれるのよ！」という想いを伝えたくなりますよ！ぜひ何度も子どもに歌ってあげてほしい。","url":"https://www.amazon.co.jp/dp/0545075521","cover":"https://m.media-amazon.com/images/I/71+mh0vIQRL._SY342_.jpg"},
+  {"id":5,"group":"1","sub":"song","title":"Down by the Station","author":"","illustrator":"Jess Stockham","pages":14,"tags":["歌","乗り物"],"description":"乗り物好きのお子さんにおすすめの歌絵本。歌を聞いていると自然と口ずさみたくなります。さらに絵が楽しく、絵を見ながら親子での会話が広がるはず。絵の中から対象を見つける作業をしながら、「Where are the firefighters?」（消防士さんはどこ？）「Can you find the taxi driver?」（タクシーの運転手どこかわかる？）など、英語での会話にもチャレンジしやすい。","url":"https://www.amazon.co.jp/dp/0859531406","cover":"https://m.media-amazon.com/images/I/81tm29yqjuL._SY342_.jpg"},
+  {"id":6,"group":"1","sub":"song","title":"Five Little Ducks","author":"","illustrator":"Penny Ives","pages":14,"tags":["歌","動物"],"description":"Down by the Stationと同じシリーズ。歌いながらアヒルの子どもの数が減っていくのをカウントしてみよう。アヒルだけでなく、池に色んな生き物が登場するので、それを楽しみながら日本語で会話をするのもおすすめ。英語で会話しなきゃ！と思わず、絵本を通じて親子の会話、親子の時間そのものを楽しみましょう。","url":"https://www.amazon.co.jp/dp/0859531414","cover":"https://m.media-amazon.com/images/I/81n+xiZmUGL._SY342_.jpg"},
+  {"id":7,"group":"1","sub":"song","title":"I Love the Mountains","author":"","illustrator":"Haily Meyers","pages":34,"tags":["歌","自然"],"description":"とても有名な曲で、口ずさみたくなるリズムの歌絵本。山や川、野原、お花畑、海、夜景など、自然の美しさ、楽しさを教えてくれます。\n数ページに一度出てくる、「Boom-Dee-Ah-Dah~」の繰り返しがとっても心地よく、読んでるママパパも頭から離れなくなるかも！","url":"https://www.amazon.co.jp/dp/1423665090","cover":"https://m.media-amazon.com/images/I/719JzBEpWRL._SY342_.jpg"},
+  {"id":8,"group":"1","sub":"classic","title":"Dear Zoo","author":"Rod Campbell","illustrator":"Rod Campbell","pages":18,"tags":["仕掛け・参加型","動物"],"description":"語彙数が少なく、親子ともにとても読みやすい。フラップ式でどの動物が出てくるかお楽しみ。何回も読んで次何が出てくるか子どもが知っていても、嬉しそうに開ける姿が見れるはず。","url":"https://www.amazon.co.jp/dp/141694737X","cover":"https://m.media-amazon.com/images/I/71PcexlBwQL._SY342_.jpg"},
+  {"id":9,"group":"1","sub":"classic","title":"Excuse Me!","author":"Karen Katz","illustrator":"Karen Katz","pages":14,"tags":["日常のことば"],"description":"乳幼児の日常を楽しくわかりやすく描くことで有名な絵本作家さん。まずはこちらでおならやげっぷをした時、プレゼントをもらった時に、なんて言うかを親子で練習してみてね。","url":"https://www.amazon.co.jp/dp/0448425858","cover":"https://m.media-amazon.com/images/I/61l7rZ9AmsL._SY342_.jpg"},
+  {"id":10,"group":"1","sub":"classic","title":"Yummy Yucky","author":"Leslie Patricelli","illustrator":"Leslie Patricelli","pages":24,"tags":["笑える","食べ物"],"description":"乳児向けの可愛くて面白い絵本をたくさん手がけているLeslie Patricelliさんの絵本。赤ちゃん向けではあるけれど、内容が面白いので幼児でも楽しめる。「スパゲッティは美味しいけど、虫は美味しくない！」「スープは美味しいけど、ソープ（石鹸）はまずい！」など、赤ん坊が変なものを食べてしまう絵をみて盛り上がること間違いなし！","url":"https://www.amazon.co.jp/dp/0763619507","cover":"https://m.media-amazon.com/images/I/61XjyL7Wo2L._SY342_.jpg"},
+  {"id":11,"group":"1","sub":"classic","title":"I am a Bunny","author":"Ole Risom","illustrator":"Richard Scarry","pages":26,"tags":["動物","自然"],"description":"絵本の巨匠の1人、Richard Scarryさんの名作。四季折々の絵がとても美しく、それぞれの季節でうさぎがどんな事をするのが好きかを、簡単で短い英文で表している絵本。絵に出てくる動物について話してみたり、あなたはどの季節が好き？と親子で会話してみるのもいいですね。","url":"https://www.amazon.co.jp/dp/0375827781","cover":"https://m.media-amazon.com/images/I/91J6aY+ccwL._SY342_.jpg"},
+  {"id":12,"group":"1","sub":"classic","title":"I Like It When . . .","author":"Mary Murphy","illustrator":"Mary Murphy","pages":22,"tags":["親子の愛情","日常のことば"],"description":"手を繋いでくれる時、ハグしてくれる時、こちょこちょする時、一緒に遊ぶ時…など、子どもがママパパにしてもらって嬉しい！と感じる瞬間を「I like it when you …」というシンプルな表現で展開していくとっても素敵な絵本。親子ともに大好きな絵本になるかも。","url":"https://www.amazon.co.jp/dp/0152056491","cover":"https://m.media-amazon.com/images/I/71yrLncFYEL._SY342_.jpg"},
+  {"id":13,"group":"1","sub":"trick","title":"Pat the Bunny","author":"Dorothy Kunhardt","illustrator":"","pages":20,"tags":["仕掛け・参加型"],"description":"色んな仕掛けがあり、五感を使って楽しめる絵本。\n小さい子向けではあるけれど、男女関係なく、「ふわふわ〜！」「ジョリジョリ！」「いい匂い！」と、色んな感覚を楽しめる。触りたい！指を入れたい！開けたい！と子どもが絵本に触れたくなること間違いなし。","url":"https://www.amazon.co.jp/dp/0307120007","cover":"https://m.media-amazon.com/images/I/61CiHUOR1BL._SY342_.jpg"},
+  {"id":14,"group":"1","sub":"trick","title":"From Head to Toe","author":"Eric Carle","illustrator":"Eric Carle","pages":28,"tags":["仕掛け・参加型","動物"],"description":"仕掛けはないけれど、体全体を使って親子で楽しめる参加型絵本。動物が色んな動きをして、「君もこんなことできるかな？」という声かけに、親子で絶対やってみたくなる！英語もシンプルで読みやすい。","url":"https://www.amazon.co.jp/dp/0694013013","cover":"https://m.media-amazon.com/images/I/91fpKqMLHKL._SY342_.jpg"},
+  {"id":15,"group":"1","sub":"trick","title":"Mr. Brown Can Moo! Can You?","author":"Dr. Seuss","illustrator":"","pages":24,"tags":["仕掛け・参加型","動物"],"description":"ドクター・スースの絵本の中でも読みやすく、オノマトペを楽しめる一冊。色んな動物の鳴き声や、雨や雷、ドアの音をMr. Brownが口で表現してみるよ。From Head to Toeと同じく、「Can you do it?」（君もできるかな？）の問いかけに子どもは絶対やってみたくなる！\n息子たちは、お布団の上で、色んなポーズをしてたよ。","url":"https://www.amazon.co.jp/dp/0679882820","cover":"https://m.media-amazon.com/images/I/81G0Maoi+QL._SY342_.jpg"},
+  {"id":16,"group":"1","sub":"rhyme","title":"Goodnight Moon","author":"Margaret Wise Brown","illustrator":"Clement Hurd","pages":34,"tags":["寝かしつけ"],"description":"夜の寝かしつけに1冊持っておきたい名作絵本。文字数も少なく、簡単なライミングが味わえる。盛り上がったり大好きになったりする絵本ではないけれど、絵の中にマザーグースの歌や昔話に出てくる場面が隠れていたり、うさぎさんの小さな動きを見つけて親子で会話したりできる。\nじわじわ良さがわかってくる絵本。","url":"https://www.amazon.co.jp/dp/0694003611","cover":"https://m.media-amazon.com/images/I/81t-IstQ+ZL._SY342_.jpg"},
+  {"id":17,"group":"1","sub":"rhyme","title":"Time for a Hug","author":"Phillis Gershator","illustrator":"Mim Green","pages":22,"tags":["親子の愛情","日常のことば"],"description":"イラストがとても可愛くて、ライミングがあるからとてもリズムよく読める。いつでも、一日何回でもハグしようね、というシンプルで素敵なメッセージが込められた一冊。「Time for a Hug」のところで毎回子どもをハグしてみてね。親子で大好きな絵本にしてほしい一冊。日常の英語での語りかけにそのまま使えるものばかり。気に入ったら同作家のTime for a Bathも、語彙は難しいけれどおすすめ。","url":"https://www.amazon.co.jp/dp/1454908564","cover":"https://m.media-amazon.com/images/I/612Pg8UFL9L._SY342_.jpg"},
+  {"id":18,"group":"1","sub":"rhyme","title":"Hop on Pop","author":"Dr. Seuss","illustrator":"","pages":24,"tags":["文字読み","歌"],"description":"絵本の巨匠、ドクター・スースでまず挑戦するならこの一冊。文字も大きく、奇妙な絵と内容で、食いつく子続出。文字読みのスタートにも最適。朗読の音源も豊富にあり、ラップ調の歌朗読も子どもウケ抜群！","url":"https://www.amazon.co.jp/dp/0375828370","cover":"https://m.media-amazon.com/images/I/61dkFYV4ShL._SY342_.jpg"},
+  {"id":19,"group":"2","sub":"","title":"A Cheese and Tomato Spider","author":"Nick Sharratt","illustrator":"Nick Sharratt","pages":24,"tags":["仕掛け・参加型","笑える"],"description":"①で紹介したような絵本は幼すぎて食いついてくれない、というお悩みの方におすすめなのがNick Sharrattさんの絵本たち。こちらはページの上下が別れていて、絵の組み合わせを変えることで、ヘンテコな絵を自分で作ることができるお楽しみ絵本。おばさんの頭を火山とセットにしたり、蜘蛛のアイスクリームを作ったり。\nとにかく英語絵本への興味付けを、という方にピッタリ。","url":"https://www.amazon.co.jp/dp/0590191594","cover":"https://m.media-amazon.com/images/I/51nyhm9C0yL._SY342_.jpg"},
+  {"id":20,"group":"2","sub":"","title":"Ketchup on Your Cornflakes?","author":"Nick Sharratt","illustrator":"Nick Sharratt","pages":24,"tags":["仕掛け・参加型","笑える","食べ物"],"description":"まだ英語力がない小学生でも理解できて、気に入ってくれる可能性が高い仕掛け絵本。上下が別れていて、食べ物や生き物を色んなものと組み合わせて「うげ〜、気持ち悪い！」など日本語でも声が出てきたらいいですね。レモネードに歯磨き粉？ポテトにアヒル乗せる？「Do you like ○○ on 〜?」の繰り返しで語彙も表現も定着するよ。","url":"https://www.amazon.co.jp/dp/0439950643","cover":"https://m.media-amazon.com/images/I/71FzhUH20qL._SY342_.jpg"},
+  {"id":21,"group":"2","sub":"","title":"Shark in the Park","author":"Nick Sharratt","illustrator":"Nick Sharratt","pages":24,"tags":["仕掛け・参加型","動物"],"description":"ページに丸い穴があいているシンプルな仕掛け絵本。\n「公園にサメがいたら？！」という突拍子な内容で、ワクワク、ドキドキの展開。Timothyくんが望遠鏡を覗くたびに、お子さんと手で望遠鏡を作って覗いてみて。","url":"https://www.amazon.co.jp/dp/0552549770","cover":"https://m.media-amazon.com/images/I/91PiJcx9YxL._SY342_.jpg"},
+  {"id":22,"group":"2","sub":"","title":"No, David!","author":"David Shannon","illustrator":"","pages":32,"tags":["日常のことば","笑える"],"description":"男の子がいるご家庭なら「分かる！分かる〜！」となること必至。イタズラ好きのDavidが家の中でやんちゃする様子を斬新な絵とシンプルな英語で表現した絵本。「No, David」がひたすら繰り返されるだけでなく、「Come back」「Don't play with food」など、普段の声かけにぜひ丸々覚えて使いたいフレーズばかり。","url":"https://www.amazon.co.jp/dp/0590930036","cover":"https://m.media-amazon.com/images/I/91ONhBtd-+L._SY342_.jpg"},
+  {"id":23,"group":"2","sub":"","title":"Don't Push the Button!","author":"Bill Cotter","illustrator":"","pages":28,"tags":["仕掛け・参加型","日常のことば","笑える"],"description":"「ぜったいおしちゃだめ」の日本語版でお馴染みの絵本。\n仕掛けはないけれど、お子さんが、ページを押したり振ったりすることで読み聞かせが成り立つ面白い絵本。\n絵本には珍しく、会話のみで進んでいくので、ぜひママパパの会話練習にもおすすめ。","url":"https://www.amazon.co.jp/dp/1492619647","cover":"https://m.media-amazon.com/images/I/81lOsNOZP2L._SY342_.jpg"},
+  {"id":24,"group":"2","sub":"","title":"Are You Ready to Play Outside?","author":"Mo Willems","illustrator":"","pages":64,"tags":["動物","笑える","お話"],"description":"Don't Push the Button!と同様、会話のみでお話が進む、とても有名な絵本シリーズ。数々の賞をとっている作家Mo Willemsさんの最も有名な絵本。大の仲良し、Gerald（ゾウ）とPiggie（ブタ）の心温まるお話。最後には必ずオチがあって、ストーリーも面白い。ページ数は多いけれど、字が大きく、就学後でも十分楽しめる。","url":"https://www.amazon.co.jp/dp/1406348252","cover":"https://m.media-amazon.com/images/I/71jBvEx-XtL._SY342_.jpg"},
+  {"id":25,"group":"2","sub":"","title":"Let's Go for a Drive!","author":"Mo Willems","illustrator":"","pages":64,"tags":["乗り物","笑える"],"description":"車が好きな子だけでなく、男女ともに楽しめる内容。おっちょこちょいのGerald（ゾウ）がドライブにいくことを提案し、Piggie（ブタ）と色んな準備をするけれど、肝心の・・・？最後のオチが面白い。\n「Drive! Drive! Drivey-drive-drive!」など繰り返しの表現も何度も言いたくなる。","url":"https://www.amazon.co.jp/dp/1406373575","cover":"https://m.media-amazon.com/images/I/81Qj-sj7hkL._SY342_.jpg"},
+  {"id":26,"group":"2","sub":"","title":"We're Going on a Bear Hunt","author":"Michael Rosen","illustrator":"Helen Oxenbury","pages":40,"tags":["歌","お話"],"description":"作家本人による歌調になった読み聞かせ動画がとってもおすすめ。ドキドキのストーリー展開と、オノマトペがふんだんに入っていて、引き込まれること間違いなし！\n暗唱音読につながる一冊。","url":"https://www.amazon.co.jp/dp/0744523230","cover":"https://m.media-amazon.com/images/I/61Kc8QzoeFL._SY342_.jpg"},
+  {"id":27,"group":"2","sub":"","title":"Pete the Cat and his Four Groovy Buttons","author":"Eric Litwin","illustrator":"James Dean","pages":40,"tags":["歌","動物"],"description":"ねこのピートシリーズは、種類がたくさんあって、動画とも連動できるのでおすすめ。年齢が高めで英語初期のお子さんも理解しやすい。ホームページも充実しており、歌朗読やワークシートも無料で手に入れることができる。","url":"https://www.amazon.co.jp/dp/0007553676","cover":"https://m.media-amazon.com/images/I/81by6N1yeYL._SY342_.jpg"},
+  {"id":28,"group":"3","sub":"","title":"Clever Rabbit and the Wolves","author":"Susanna Davidson","illustrator":"Emilie Vanvolsem","pages":32,"tags":["お話","動物"],"description":"ストーリー性を好む年齢になってきたら、少しずつステップアップして、読み聞かせたい絵本。ネイティブアメリカンに伝わる民話の一つ。レベル毎のシリーズで出版されているもので、英語苦手さんでも読みやすい。賢いうさぎが、知恵を使って狼を騙して逃れるというストーリー。","url":"https://www.amazon.co.jp/dp/140950106X","cover":"https://m.media-amazon.com/images/I/51aVy1sWPqL._SY342_.jpg"},
+  {"id":29,"group":"3","sub":"","title":"Papa, Please Get the Moon for Me","author":"","illustrator":"Eric Carle","pages":32,"tags":["親子の愛情","お話","自然"],"description":"エリック・カールの絵本でぜひおさえておきたい1冊。満月が大きく開く仕掛け絵本もあり。しっとり読み聞かせる絵本でありながら、娘を想う父親の愛情を感じるお話で、月の満ち欠けも絵本から学ぶことができる。","url":"https://www.amazon.co.jp/dp/0689829590","cover":"https://m.media-amazon.com/images/I/71DXm02dvrL._SY342_.jpg"},
+  {"id":30,"group":"3","sub":"","title":"The Doorbell Rang","author":"Pat Hutchins","illustrator":"Pat Hutchins","pages":24,"tags":["お話","食べ物"],"description":"「あるアメリカの家庭の台所」という、たった1場面で話が展開されていく。お客さんがくるたびに、ママが作ったクッキーの取り分が少なくなっていくストーリーで、割り算を楽しく考えるきっかけにも。英文は少し難しいけれど、繰り返しが多く、比較級の表現が自然と身についていく。","url":"https://www.amazon.co.jp/dp/0688092349","cover":"https://m.media-amazon.com/images/I/71BwyJrjvTL._SY342_.jpg"},
+  {"id":31,"group":"3","sub":"","title":"Don't Forget The Bacon!","author":"Pat Hutchins","illustrator":"","pages":24,"tags":["笑える","ことば遊び"],"description":"お母さんに買い物を頼まれた男の子が、街を歩いて色んな景色をみるたびに、買い物リストが変化していく。\n伝言ゲームのように単語が少しずつ変わっていく、言葉遊びが楽しい一冊。繰り返しの表現が多いので、単語は少し難しいけれど、読みやすくてオチも面白い。","url":"https://www.amazon.co.jp/dp/0099413981","cover":"https://m.media-amazon.com/images/I/714I8NE6yxL._SY342_.jpg"},
+  {"id":32,"group":"3","sub":"","title":"The Very Hungry Caterpillar","author":"Eric Carle","illustrator":"Eric Carle","pages":32,"tags":["歌","自然"],"description":"有名な「はらぺこあおむし」の原作。蝶の変態がテーマなので、小さい子には理解しにくいけれど、楽しい歌と一緒にぜひ長期間に渡って愛読してほしい一冊。\n曜日の英語（日本語も）はなかなか身につかないけれど、気にせずに色んな場面で出会っていくうちにマスターしていくよ。","url":"https://www.amazon.co.jp/dp/0399256733","cover":"https://m.media-amazon.com/images/I/81sCoouWt6L._SX445_.jpg"},
+  {"id":33,"group":"3","sub":"","title":"Rain","author":"Sam Usher","illustrator":"Sam Usher","pages":40,"tags":["お話","自然"],"description":"絵がとにかく美しい。雨の日にお出かけできないでいる孫とおじいちゃん。やっと雨が止んで、2人でお出かけする際、想像力が膨らんで、楽しい1日に。心温まるストーリーとともに想像力の素晴らしさをぜひ絵本から感じてほしい。","url":"https://www.amazon.co.jp/dp/1787413152","cover":"https://m.media-amazon.com/images/I/81BbkXO1DsL._SY342_.jpg"},
+  {"id":34,"group":"3","sub":"","title":"Don't Let the Pigeon Drive the Bus!","author":"Mo Willems","illustrator":"Mo Willems","pages":36,"tags":["乗り物","笑える"],"description":"Mo Willemsさんの別シリーズ。好奇心旺盛なPigeon（ハト）が主人公。バスをどうしても運転したい！と言うわがままなPigeonが、あの手この手で読み手に問いかけをしてくる。最後に必ずオチがあり、思わず笑っちゃう絵本シリーズ。英語力がついてきたら、ぜひチャレンジしてみて。","url":"https://www.amazon.co.jp/dp/078681988X","cover":"https://m.media-amazon.com/images/I/7157CblHHcL._SY342_.jpg"},
+  {"id":35,"group":"3","sub":"","title":"There's a Fly Guy in My Soup","author":"Tedd Arnold","illustrator":"Tedd Arnold","pages":30,"tags":["笑える","お話"],"description":"ニューヨークタイムズベストセラー作家の有名なシリーズ。男の子とハエが主人公のユーモアたっぷりのお話。旅行先で訪れた素敵なレストランで、ハエのFly guyがお客のスープに入って、次々とお客を驚かせ、最後は大変なことに。就学前後の男の子ウケ間違いなし！","url":"https://www.amazon.co.jp/dp/0545312841","cover":"https://m.media-amazon.com/images/I/713qY8+AYVL._SY342_.jpg"}
+]
+  </script>
+
+  <script>
+    const bookItems = JSON.parse(document.getElementById('book-data').textContent);
+    const state = { query: '', group: new Set(), interest: new Set() };
+    const gridKey = (item) => (item.group === '1' ? item.sub : item.group);
+    const grids = {};
+    document.querySelectorAll('[data-grid]').forEach((grid) => { grids[grid.dataset.grid] = grid; });
+    const blocks = {
+      song: document.getElementById('subSong'),
+      classic: document.getElementById('subClassic'),
+      trick: document.getElementById('subTrick'),
+      rhyme: document.getElementById('subRhyme')
+    };
+    const sections = {
+      '1': document.getElementById('group1Section'),
+      '2': document.getElementById('group2Section'),
+      '3': document.getElementById('group3Section')
+    };
+    const bookIcon = '<svg viewBox="0 0 64 64"><path d="M8 15h18c4 0 6 3 6 7v30c0-4-2-7-6-7H8V15ZM56 15H38c-4 0-6 3-6 7v30c0-4 2-7 6-7h18V15Z"/></svg>';
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"]/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[char]));
+    }
+
+    function paragraphs(text) {
+      return text.split('\n').map((line) => `<p>${escapeHtml(line)}</p>`).join('');
+    }
+
+    function metaRows(item) {
+      const rows = [];
+      if (item.author) rows.push(`<li><strong>著者</strong><span>${escapeHtml(item.author)}</span></li>`);
+      if (item.illustrator) rows.push(`<li><strong>イラスト</strong><span>${escapeHtml(item.illustrator)}</span></li>`);
+      rows.push(`<li><strong>ページ数</strong><span>${escapeHtml(item.pages)}</span></li>`);
+      return rows.join('');
+    }
+
+    function cardTemplate(item) {
+      const chips = item.tags.slice(0, 3).map((tag) => `<li class="interest-chip">${escapeHtml(tag)}</li>`).join('');
+      return `
+        <article class="book-card" data-item-id="${item.id}" data-group="${item.group}">
+          <a class="book-card__visual" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHtml(item.title)}をAmazonで見る">
+            <img class="book-card__cover" src="${escapeHtml(item.cover)}" alt="${escapeHtml(item.title)}の表紙" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentElement.classList.add('is-fallback');this.remove();">
+            <span class="book-card__icon" aria-hidden="true">${bookIcon}</span>
+          </a>
+          <div class="book-card__head">
+            <p class="book-card__number">No.${String(item.id).padStart(2, '0')}</p>
+            <h3 class="book-card__title">${escapeHtml(item.title)}</h3>
+          </div>
+          <ul class="meta-list">${metaRows(item)}</ul>
+          <ul class="interest-chips" aria-label="好きなもののキーワード">${chips}</ul>
+          <details>
+            <summary>トコのおすすめを読む</summary>
+            <div class="book-card__detail">
+              ${paragraphs(item.description)}
+              <a class="shop-btn" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">Amazonで見る</a>
+            </div>
+          </details>
+        </article>`;
+    }
+
+    function matchesFilters(item) {
+      const searchable = [item.title, item.author, item.illustrator, item.description, ...item.tags].join(' ').toLowerCase();
+      const matchesQuery = !state.query || searchable.includes(state.query);
+      const matchesGroup = state.group.size === 0 || state.group.has(item.group);
+      const matchesInterest = state.interest.size === 0 || item.tags.some((value) => state.interest.has(value));
+      return matchesQuery && matchesGroup && matchesInterest;
+    }
+
+    function renderItems(items) {
+      Object.values(grids).forEach((grid) => { grid.innerHTML = ''; });
+      const counts = {};
+      const groupCounts = { '1': 0, '2': 0, '3': 0 };
+      items.forEach((item) => {
+        const key = gridKey(item);
+        grids[key].insertAdjacentHTML('beforeend', cardTemplate(item));
+        counts[key] = (counts[key] || 0) + 1;
+        groupCounts[item.group] += 1;
+      });
+      Object.entries(blocks).forEach(([key, block]) => { block.hidden = !counts[key]; });
+      Object.entries(sections).forEach(([group, section]) => { section.hidden = groupCounts[group] === 0; });
+      document.getElementById('resultCount').textContent = `${items.length}冊表示中`;
+      document.getElementById('emptyState').classList.toggle('is-visible', items.length === 0);
+    }
+
+    function applyFilters() {
+      renderItems(bookItems.filter(matchesFilters));
+    }
+
+    function resetAllFilters() {
+      state.query = '';
+      state.group.clear();
+      state.interest.clear();
+      document.getElementById('searchInput').value = '';
+      document.querySelectorAll('.filter-btn').forEach((button) => button.setAttribute('aria-pressed', 'false'));
+      applyFilters();
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (event) => {
+      state.query = event.target.value.trim().toLowerCase();
+      applyFilters();
+    });
+
+    document.querySelectorAll('.filter-btn').forEach((button) => {
+      button.addEventListener('click', () => {
+        const set = state[button.dataset.filterGroup];
+        const value = button.dataset.filter;
+        if (set.has(value)) {
+          set.delete(value);
+          button.setAttribute('aria-pressed', 'false');
+        } else {
+          set.add(value);
+          button.setAttribute('aria-pressed', 'true');
+        }
+        applyFilters();
+      });
+    });
+
+    document.getElementById('resetFilters').addEventListener('click', resetAllFilters);
+    document.querySelector('[data-reset-all]').addEventListener('click', resetAllFilters);
+    renderItems(bookItems);
+  </script>
+</body>
+</html>
