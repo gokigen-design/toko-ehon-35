@@ -128,10 +128,10 @@ for (const fn of ['applyFilters', 'renderItems', 'resetAllFilters']) {
   assert(html.includes(`function ${fn}`), `${fn} がありません`);
 }
 
-// 一番上の画像（前回と同じ作り）
-assert(html.includes('src="assets/hero-toko-ehon-35.webp"'), '一番上の画像がありません');
+// 一番上（絵本BEST50と同じ、写真＋木の枠＋紙のカード）
+assert(html.includes('src="assets/fv-hero.webp"') && html.includes('class="hero-card"'), '一番上の写真とカードがありません');
 assert(html.includes('fetchpriority="high"'), '一番上の画像の優先読み込み指定がありません');
-assert(fs.existsSync(path.join(root, 'assets', 'hero-toko-ehon-35.webp')), 'assets/hero-toko-ehon-35.webp がありません');
+assert(fs.existsSync(path.join(root, 'assets', 'fv-hero.webp')), 'assets/fv-hero.webp がありません');
 
 // 前回（toko-video-22）と同じ文字サイズ・大きさ
 for (const rule of [
@@ -151,7 +151,7 @@ for (const rule of [
 
 // 公開用 dist/ は index.html と画像だけで、手元と同じ中身
 const distFiles = fs.readdirSync(distDir, { recursive: true }).filter((name) => !path.basename(name).startsWith('.')).sort();
-assert(JSON.stringify(distFiles) === JSON.stringify(['assets', 'assets/hero-toko-ehon-35.webp', 'index.html']), `dist/ に余計なものがあります: ${distFiles.join(', ')}`);
+assert(JSON.stringify(distFiles) === JSON.stringify(['assets', 'assets/fv-hero.webp', 'index.html']), `dist/ に余計なものがあります: ${distFiles.join(', ')}`);
 assert(fs.readFileSync(path.join(distDir, 'index.html'), 'utf8') === html, 'dist/index.html が index.html と違います');
 
 console.log('PASS: 35冊（①18・②9・③8）、PDFとの照合、表示ルール、検索機能、公開用フォルダを確認しました');
